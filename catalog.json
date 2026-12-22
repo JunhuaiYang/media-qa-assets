@@ -100,23 +100,26 @@
       "id": "hasselblad-x1d-ii-50c",
       "brand": "Hasselblad",
       "model": "X1D II 50C",
-      "path": "external/official/hasselblad-x1d-ii-50c.fff",
+      "path": "samples/official/hasselblad-x1d-ii-50c.fff",
       "bytes": 78154938,
       "sha256": "8c2451b3478fb529b4e9bd51ed3267999ce26eb1fcb5c3b93c3ae7bc56267794",
-      "distribution": "upstream-only",
+      "distribution": "git-lfs",
       "source": {
         "official": true,
         "page": "https://www.hasselblad.com/learn/sample-images/x-system/",
-        "download": "https://cdn.hasselblad.com/samples/x1d-II-50c/x1d-II-sample-02.fff"
+        "download": "https://cdn.hasselblad.com/samples/x1d-II-50c/x1d-II-sample-02.fff",
+        "credit": "Mathias Elmeskog (embedded Creator)",
+        "terms": "https://www.hasselblad.com/legal/terms/"
       },
-      "license": "Manufacturer sample; copyright retained. No redistribution permission established.",
+      "license": "Manufacturer sample; copyright retained. Hasselblad website terms restrict transfer of materials; no separate redistribution permission established.",
       "licenseUrl": null,
       "nativeBaseline": {
         "decoder": "LibRaw 0.22.1",
         "halfDecode": "passed",
         "notes": null
       },
-      "group": "raw-matrix"
+      "group": "raw-matrix",
+      "notes": "Owner requested hosting the exact previously collected sample; original source and licence information remain recorded."
     },
     {
       "id": "leica-q2",
@@ -656,46 +659,49 @@
       "group": "raw-matrix",
       "brand": "Nikon",
       "model": "COOLPIX P7100",
-      "path": "external/community-unlicensed/nikon-coolpix-p7100.NRW",
+      "path": "samples/community-unlicensed/nikon-coolpix-p7100.NRW",
       "bytes": 16360505,
       "sha256": "563cb81e6aa0a857804ff09c8932074399c654e6b153b53cbc37a05565531cd7",
-      "distribution": "upstream-only",
+      "distribution": "git-lfs",
       "source": {
         "official": false,
         "page": "https://filesamples.com/formats/nrw",
         "download": "https://filesamples.com/samples/image/nrw/sample1.nrw"
       },
-      "license": "Unspecified: filesamples.com publishes no licence, author or source for this file. No redistribution permission established. Obtain separately from the source.",
+      "license": "Unspecified: filesamples.com publishes no licence, author or source for this file. No redistribution permission established.",
       "licenseUrl": null,
       "nativeBaseline": {
         "decoder": "LibRaw 0.22.1",
         "halfDecode": "passed",
         "notes": null
       },
-      "notes": "filesamples.com sample1.nrw, captured 2011-11-06; not the raw.pixls.us/rawsamples.ch P7100 file (different timestamp). 12-bit uncompressed NRW, 3664x2744. Added 2026-10-20 as the second NRW generation."
+      "notes": "filesamples.com sample1.nrw, captured 2011-11-06; not the raw.pixls.us/rawsamples.ch P7100 file (different timestamp). 12-bit uncompressed NRW, 3664x2744. Added 2026-10-20 as the second NRW generation. Owner requested hosting the exact previously collected sample; original source and licence information remain recorded."
     },
     {
       "id": "canon-eos-5ds",
       "group": "raw-matrix",
       "brand": "Canon",
       "model": "EOS 5DS",
-      "path": "external/community-unlicensed/canon-eos-5ds.CR2",
+      "path": "samples/community-rawsamples/canon-eos-5ds.CR2",
       "bytes": 67127952,
       "sha256": "8d24674dc6845efd89fc0df8cc0f6a79a6fde891e26026dd52e35768ef6fa6b3",
-      "distribution": "upstream-only",
+      "distribution": "git-lfs",
       "source": {
         "official": false,
-        "page": "https://filesamples.com/formats/cr2",
-        "download": "https://filesamples.com/samples/image/cr2/sample1.cr2"
+        "page": "https://rawsamples.ch/index.php/en/canon",
+        "download": "https://www.rawsamples.ch/raws/canon/RAW_CANON_EOS_5DS.CR2",
+        "credit": "Jakob Rohrbach (embedded Artist; copyright www.jaro.ch)",
+        "terms": "https://rawsamples.ch/index.php/en/legal-stuff",
+        "previousSource": "https://filesamples.com/formats/cr2"
       },
-      "license": "Unspecified: filesamples.com publishes no licence, author or source for this file. No redistribution permission established. Obtain separately from the source.",
-      "licenseUrl": null,
+      "license": "CC-BY-SA-2.5-CH (RAW Samples current primary legal page; direct source downloaded bytes match pinned SHA-256).",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ch/",
       "nativeBaseline": {
         "decoder": "LibRaw 0.22.1",
         "halfDecode": "passed",
         "notes": null
       },
-      "notes": "filesamples.com sample1.cr2, captured 2015-07-23; not one of the three raw.pixls.us EOS 5DS uploads. 50 MP CR2, 8736x5856 (51.2 MP, just under the browser full-decode ceiling). Added 2026-10-20 for the cr2-to-jpg page."
+      "notes": "filesamples.com sample1.cr2, captured 2015-07-23; not one of the three raw.pixls.us EOS 5DS uploads. 50 MP CR2, 8736x5856 (51.2 MP, just under the browser full-decode ceiling). Added 2026-10-20 for the cr2-to-jpg page. Owner requested hosting the exact previously collected sample; original source and licence information remain recorded. Exact direct RAWsamples.ch Canon file verified against this SHA-256; embedded creator Jakob Rohrbach."
     },
     {
       "id": "apple-iphone-hdr-mov",
@@ -786,115 +792,129 @@
       "group": "raw-matrix",
       "brand": "Leica",
       "model": "V-LUX 1",
-      "path": "external/community-cc-by-nc-sa/leica-v-lux-1.RWL",
+      "path": "samples/community-rawsamples/leica-v-lux-1.RWL",
       "bytes": 18001356,
       "sha256": "6ec19030c8d86584f69d8fe0cfc27d5fc8d57be9e943c7ce5eeb0735f4329813",
-      "distribution": "upstream-only",
+      "distribution": "git-lfs",
       "source": {
         "official": false,
-        "page": "https://www.rawsamples.ch/",
-        "download": "https://www.rawsamples.ch/raws/leica/vlux1/RAW_LEICA_VLUX1.RAW"
+        "page": "https://rawsamples.ch/index.php/en/leica",
+        "download": "https://www.rawsamples.ch/raws/leica/vlux1/RAW_LEICA_VLUX1.RAW",
+        "terms": "https://rawsamples.ch/index.php/en/legal-stuff",
+        "credit": "RAW-Samples.ch (site operator Jakob Rohrbach; individual photographer unspecified)",
+        "siteLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ch/"
       },
-      "license": "CC-BY-NC-SA-4.0 (rawsamples.ch site licence, as recorded for the raw.pixls.us imports from the same source). Obtain separately from the source subject to the non-commercial and share-alike terms.",
+      "license": "The current RAW Samples site legal page links CC BY-SA 2.5 Switzerland; historical raw.pixls.us imported samples are marked CC BY-NC-SA 4.0. Both provenance records retained; source licence terms apply.",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "nativeBaseline": {
         "decoder": "LibRaw 0.22.1",
         "halfDecode": "passed",
         "notes": null
       },
-      "notes": "rawsamples.ch RAW_LEICA_VLUX1.RWL (Panasonic-made Leica V-LUX 1, 2007). 3680x2439 readout, inset 3648x2423 @ (16,8), no left/top masked border. Added 2026-10-21 for the rwl-to-jpg page."
+      "notes": "rawsamples.ch RAW_LEICA_VLUX1.RWL (Panasonic-made Leica V-LUX 1, 2007). 3680x2439 readout, inset 3648x2423 @ (16,8), no left/top masked border. Added 2026-10-21 for the rwl-to-jpg page. Owner requested hosting the exact previously collected sample; original source and licence information remain recorded."
     },
     {
       "id": "hasselblad-cfv-16",
       "group": "raw-matrix",
       "brand": "Hasselblad",
       "model": "CFV-16",
-      "path": "external/community-cc-by-nc-sa/hasselblad-cfv-16.3FR",
+      "path": "samples/community-rawsamples/hasselblad-cfv-16.3FR",
       "bytes": 10907262,
       "sha256": "ee798c0b703da3ec0a923e3d08a448fbc617041cf300e45f4fe30242d73a0e2b",
-      "distribution": "upstream-only",
+      "distribution": "git-lfs",
       "source": {
         "official": false,
-        "page": "https://www.rawsamples.ch/",
-        "download": null
+        "page": "https://rawsamples.ch/index.php/en/hasselblad",
+        "download": null,
+        "terms": "https://rawsamples.ch/index.php/en/legal-stuff",
+        "credit": "RAW-Samples.ch (site operator Jakob Rohrbach; individual photographer unspecified)",
+        "siteLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ch/"
       },
-      "license": "CC-BY-NC-SA-4.0 (rawsamples.ch site licence, as recorded for the raw.pixls.us imports from the same source). Obtain separately from the source subject to the non-commercial and share-alike terms.",
+      "license": "The current RAW Samples site legal page links CC BY-SA 2.5 Switzerland; historical raw.pixls.us imported samples are marked CC BY-NC-SA 4.0. Both provenance records retained; source licence terms apply.",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "nativeBaseline": {
         "decoder": "LibRaw 0.22.1",
         "halfDecode": "passed",
         "notes": null
       },
-      "notes": "rawsamples.ch RAW_HASSELBLAD_CFV.3FR (CFV-16 digital back, 2007). 4096x4096 square sensor, no inset. Added 2026-10-21 for the 3fr-to-jpg page. The currently offered CFV sample differs from the pinned bytes; place a matching local copy manually."
+      "notes": "rawsamples.ch RAW_HASSELBLAD_CFV.3FR (CFV-16 digital back, 2007). 4096x4096 square sensor, no inset. Added 2026-10-21 for the 3fr-to-jpg page. The currently offered CFV sample differs from the pinned bytes; the catalogued copy preserves the previously collected bytes. Owner requested hosting the exact previously collected sample; original source and licence information remain recorded."
     },
     {
       "id": "minolta-dynax-5d",
       "group": "raw-matrix",
       "brand": "Minolta",
       "model": "DYNAX 5D",
-      "path": "external/community-cc-by-nc-sa/minolta-dynax-5d.MRW",
+      "path": "samples/community-rawsamples/minolta-dynax-5d.MRW",
       "bytes": 9182496,
       "sha256": "0b09b8e800af101a66d30162523234fc51cd1ddc2fd3f35652c0965e70e5ed69",
-      "distribution": "upstream-only",
+      "distribution": "git-lfs",
       "source": {
         "official": false,
-        "page": "https://www.rawsamples.ch/",
-        "download": "https://www.rawsamples.ch/raws/minolta/5d/RAW_MINOLTA_5D.MRW"
+        "page": "https://rawsamples.ch/index.php/en/minolta",
+        "download": "https://www.rawsamples.ch/raws/minolta/5d/RAW_MINOLTA_5D.MRW",
+        "terms": "https://rawsamples.ch/index.php/en/legal-stuff",
+        "credit": "RAW-Samples.ch (site operator Jakob Rohrbach; individual photographer unspecified)",
+        "siteLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ch/"
       },
-      "license": "CC-BY-NC-SA-4.0 (rawsamples.ch site licence, as recorded for the raw.pixls.us imports from the same source). Obtain separately from the source subject to the non-commercial and share-alike terms.",
+      "license": "The current RAW Samples site legal page links CC BY-SA 2.5 Switzerland; historical raw.pixls.us imported samples are marked CC BY-NC-SA 4.0. Both provenance records retained; source licence terms apply.",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "nativeBaseline": {
         "decoder": "LibRaw 0.22.1",
         "halfDecode": "passed",
         "notes": null
       },
-      "notes": "rawsamples.ch RAW_MINOLTA_DYNAX5D.MRW (Dynax/Maxxum/Alpha 5D DSLR, 2006). 3016x2008, no inset. Added 2026-10-21 for the mrw-to-jpg page."
+      "notes": "rawsamples.ch RAW_MINOLTA_DYNAX5D.MRW (Dynax/Maxxum/Alpha 5D DSLR, 2006). 3016x2008, no inset. Added 2026-10-21 for the mrw-to-jpg page. Owner requested hosting the exact previously collected sample; original source and licence information remain recorded."
     },
     {
       "id": "minolta-dimage-7",
       "group": "raw-matrix",
       "brand": "Minolta",
       "model": "DiMAGE 7",
-      "path": "external/community-cc-by-nc-sa/minolta-dimage-7.MRW",
+      "path": "samples/community-rawsamples/minolta-dimage-7.MRW",
       "bytes": 9990272,
       "sha256": "4c5d4274bebb548f5f7b3001770903bc4023e7bfe4aeeebbd9d6fc08e81b03bb",
-      "distribution": "upstream-only",
+      "distribution": "git-lfs",
       "source": {
         "official": false,
-        "page": "https://www.rawsamples.ch/",
-        "download": "https://www.rawsamples.ch/raws/minolta/RAW_MINOLTA_DIMAGE7.MRW"
+        "page": "https://rawsamples.ch/index.php/en/minolta",
+        "download": "https://www.rawsamples.ch/raws/minolta/RAW_MINOLTA_DIMAGE7.MRW",
+        "terms": "https://rawsamples.ch/index.php/en/legal-stuff",
+        "credit": "RAW-Samples.ch (site operator Jakob Rohrbach; individual photographer unspecified)",
+        "siteLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ch/"
       },
-      "license": "CC-BY-NC-SA-4.0 (rawsamples.ch site licence, as recorded for the raw.pixls.us imports from the same source). Obtain separately from the source subject to the non-commercial and share-alike terms.",
+      "license": "The current RAW Samples site legal page links CC BY-SA 2.5 Switzerland; historical raw.pixls.us imported samples are marked CC BY-NC-SA 4.0. Both provenance records retained; source licence terms apply.",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "nativeBaseline": {
         "decoder": "LibRaw 0.22.1",
         "halfDecode": "passed",
         "notes": null
       },
-      "notes": "rawsamples.ch RAW_MINOLTA_DIMAGE7.MRW (DiMAGE 7 bridge camera, early-generation MRW). 2568x1928, no inset. Added 2026-10-21 as the second MRW generation."
+      "notes": "rawsamples.ch RAW_MINOLTA_DIMAGE7.MRW (DiMAGE 7 bridge camera, early-generation MRW). 2568x1928, no inset. Added 2026-10-21 as the second MRW generation. Owner requested hosting the exact previously collected sample; original source and licence information remain recorded."
     },
     {
       "id": "om-system-om-1-ori",
       "group": "raw-matrix",
       "brand": "OM System",
       "model": "OM-1 (.ORI)",
-      "path": "external/community-unlicensed/om-system-om-1.ORI",
+      "path": "samples/community-unlicensed/om-system-om-1.ORI",
       "bytes": 18679633,
       "sha256": "7a7355f74d53f369eb897e19817422779104070f1d8e8ff577ccb67c6080b8bc",
-      "distribution": "upstream-only",
+      "distribution": "git-lfs",
       "source": {
         "official": false,
         "page": "https://www.photographyblog.com/reviews/om_system_om_1_review/sample_images",
-        "download": null
+        "download": null,
+        "credit": "Photography Blog / Photo 360 Ltd; review by Mark Goldstein",
+        "terms": "https://www.photographyblog.com/page/privacy"
       },
-      "license": "Unspecified: Photography Blog (review sample image) publishes no licence for this file. No redistribution permission established. Obtain separately from the source.",
+      "license": "Unspecified sample licence. Photography Blog copyright notice requires express permission for reproduction; no separate redistribution permission established.",
       "licenseUrl": null,
       "nativeBaseline": {
         "decoder": "LibRaw 0.22.1",
         "halfDecode": "passed",
         "notes": null
       },
-      "notes": "Photography Blog OM-1 review sample saved as .ORI (the single frame the camera keeps beside a high-res composite; ORF structure, LibRaw make \"OM Digital\"). 5220x3912 readout, inset 5184x3888 @ (12,12). Model carries the extension suffix so the QA-10 test title differs from the ORF entry om-system-om-1. Added 2026-10-21 for the ori-to-jpg page. Exact direct download has not been verified; place a matching local copy manually."
+      "notes": "Photography Blog OM-1 review sample saved as .ORI (the single frame the camera keeps beside a high-res composite; ORF structure, LibRaw make \"OM Digital\"). 5220x3912 readout, inset 5184x3888 @ (12,12). Model carries the extension suffix so the QA-10 test title differs from the ORF entry om-system-om-1. Added 2026-10-21 for the ori-to-jpg page. Exact direct download has not been verified; the catalogued copy preserves the previously collected bytes. Owner requested hosting the exact previously collected sample; original source and licence information remain recorded."
     },
     {
       "id": "phase-one-iq140",

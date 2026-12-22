@@ -7,7 +7,9 @@ file size, SHA-256, licence and distribution for each fixture.
 ## Layout
 
 - `samples/community-cc0/` — cross-brand RAW compatibility fixtures with CC0 provenance.
-- `samples/official/` — official SDK fixtures with upstream notices under `notices/`.
+- `samples/community-rawsamples/` — RAW-Samples.ch files with source-specific Creative Commons provenance.
+- `samples/community-unlicensed/` — publicly sourced RAW files with no established redistribution licence.
+- `samples/official/` — vendor RAW and SDK fixtures; upstream notices where supplied.
 - `samples/camera/` — real camera photo and video fixtures contributed by the maintainer.
 - `samples/synthetic/` — generated charts, video clips and LUTs for reproducible tests.
 - `external/` — locally obtained third-party samples whose distribution is restricted;
@@ -29,8 +31,10 @@ git lfs pull
 Licences are recorded per sample. The CC0 community files retain their source
 and licence information; official samples retain upstream licence notices.
 Generated and maintainer-contributed samples are available for media QA and testing.
-The catalog includes upstream-only files to document coverage and verify local
-copies; this repository does not distribute these files.
+The catalog also records RAW-Samples.ch files with current CC BY-SA and historical CC BY-NC-SA provenance, and samples
+whose sources have not established a redistribution licence. Original rights
+and source-specific terms apply to these files. No additional licence is
+asserted by this repository.
 
 ## Provenance and regeneration
 
@@ -83,10 +87,9 @@ notices under `notices/`.
 
 ## External samples
 
-The catalog identifies the upstream source and expected hash for each `upstream-only`
-entry. Obtain those files from their original sources or place existing authorised
-local copies under the listed `external/` paths. Respect the source's licence and
-terms. These files are excluded from Git and may be absent from a fresh checkout.
+The catalog may include `upstream-only` entries for optional locally obtained
+files. Such files belong under the ignored `external/` paths. The current
+revision publishes every catalogued sample through Git LFS.
 
 ## Scope
 
