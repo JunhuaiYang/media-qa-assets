@@ -1,0 +1,5 @@
+/external/
+/validation/
+/private/*
+!/private/README.md
+.DS_Store

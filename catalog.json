@@ -1,0 +1,964 @@
+{
+  "schema": 1,
+  "collection": "media-qa-assets",
+  "collectedDate": "2026-10-20",
+  "groups": {
+    "raw-matrix": "Cross-brand RAW compatibility matrix (one or more frames per format).",
+    "camera": "Maintainer-contributed straight-out-of-camera photo and video fixtures.",
+    "synthetic": "Reproducible FFmpeg-generated media and LUTs for ordinary e2e / unit tests."
+  },
+  "samples": [
+    {
+      "id": "canon-eos-r",
+      "brand": "Canon",
+      "model": "EOS R",
+      "path": "samples/community-cc0/canon-eos-r.CR3",
+      "bytes": 29045112,
+      "sha256": "cfd118af4477ef37538eb953421572a7a5c80694e59764049223107cc0c9ae83",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/4611/nice/Canon - EOS R - 3:2.CR3"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "dji-mavic-3-pro",
+      "brand": "DJI",
+      "model": "FC4382",
+      "path": "samples/community-cc0/dji-mavic-3-pro.DNG",
+      "bytes": 14884352,
+      "sha256": "f33ddaf2a7fa70b395abced251faccea11100d2ab7e54ae0a6adbff043d72027",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/7823/nice/DJI - FC4382 - 16bit (4:3).DNG"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "fujifilm-x-t4",
+      "brand": "Fujifilm",
+      "model": "X-T4",
+      "path": "samples/community-cc0/fujifilm-x-t4.RAF",
+      "bytes": 26971008,
+      "sha256": "871836938ffa695f4c41765ddb107c2703ce755f7f3ced7e10f9e04746f1734e",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/3918/nice/Fujifilm - X-T4 - 14bit 14bit compressed (3:2).RAF"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "gopro-hero6-black",
+      "brand": "GoPro",
+      "model": "HERO6 Black",
+      "path": "samples/official/gopro-hero6-black.GPR",
+      "bytes": 3071480,
+      "sha256": "82e8abdbe66db44e08f01078fe3174cd77d8a9414844f0526cd2d8177cec9778",
+      "distribution": "git-lfs",
+      "source": {
+        "official": true,
+        "page": "https://github.com/gopro/gpr",
+        "download": "https://raw.githubusercontent.com/gopro/gpr/master/data/samples/Hero6/GOPR0024.GPR"
+      },
+      "license": "Official SDK sample; repository dual MIT/Apache-2.0 license, retain upstream notices.",
+      "licenseUrl": null,
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "failed",
+        "notes": "Metadata opens successfully, but unpack() rejects GPR compressed pixel data in the current bundled LibRaw build."
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "hasselblad-x1d-ii-50c",
+      "brand": "Hasselblad",
+      "model": "X1D II 50C",
+      "path": "external/official/hasselblad-x1d-ii-50c.fff",
+      "bytes": 78154938,
+      "sha256": "8c2451b3478fb529b4e9bd51ed3267999ce26eb1fcb5c3b93c3ae7bc56267794",
+      "distribution": "upstream-only",
+      "source": {
+        "official": true,
+        "page": "https://www.hasselblad.com/learn/sample-images/x-system/",
+        "download": "https://cdn.hasselblad.com/samples/x1d-II-50c/x1d-II-sample-02.fff"
+      },
+      "license": "Manufacturer sample; copyright retained. No redistribution permission established.",
+      "licenseUrl": null,
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "leica-q2",
+      "brand": "Leica",
+      "model": "Q2",
+      "path": "samples/community-cc0/leica-q2.DNG",
+      "bytes": 87194624,
+      "sha256": "a71f98405e9e9c1e4ac0f2d2e6c52d65daae3234fc0a9f6eed2a84ee4ce794ad",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/3204/nice/Leica - Q2 - 14bit 14bit uncompressed (3:2).DNG"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "nikon-z6",
+      "brand": "Nikon",
+      "model": "Z 6",
+      "path": "samples/community-cc0/nikon-z6.NEF",
+      "bytes": 25994889,
+      "sha256": "8ca94584578b35a422744c1a610174ce37df0691588edfdecaec3111b3fbbb02",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/3581/nice/Nikon - Z 6 - 14bit 14bit compressed (3:2).NEF"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "om-system-om-1",
+      "brand": "OM System",
+      "model": "OM-1",
+      "path": "samples/community-cc0/om-system-om-1.ORF",
+      "bytes": 21820729,
+      "sha256": "bf2eef6becc0851e48231617c3e2eac27a2cdb44c75b93035c561d837952c18b",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/5283/nice/OM System - OM-1 - 16bit (4:3).ORF"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "panasonic-g9",
+      "brand": "Panasonic",
+      "model": "DC-G9",
+      "path": "samples/community-cc0/panasonic-g9.RW2",
+      "bytes": 24272896,
+      "sha256": "cfb015a89d7af92306328868e6d87ac7974c427612608016821dfb336e8e3faa",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/3219/nice/Panasonic - DC-G9 - 4:3.RW2"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "pentax-k1",
+      "brand": "Pentax",
+      "model": "K-1",
+      "path": "samples/community-cc0/pentax-k1.PEF",
+      "bytes": 46896111,
+      "sha256": "068c902e7b38ac31c7c6eca5c55f69ca395ec6aa7170489281b692a893d0fee9",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/2469/nice/Pentax - K-1 - 14bit (3:2).PEF"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "ricoh-gr-iii",
+      "brand": "Ricoh",
+      "model": "GR III",
+      "path": "samples/community-cc0/ricoh-gr-iii.DNG",
+      "bytes": 33374940,
+      "sha256": "05513ee72f7cac4165534c9f64995412084f414a033c80c473c79fd94154292e",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/3115/nice/Ricoh - GR III - 14bit (3:2).DNG"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "sigma-dp2-merrill",
+      "brand": "Sigma",
+      "model": "SIGMA DP2 Merrill",
+      "path": "samples/community-cc0/sigma-dp2-merrill.X3F",
+      "bytes": 49812540,
+      "sha256": "6236912c716052b9fbf66bb95e217a9aa43ecdc47ec8b397ea19bf50b2a7c040",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/855/nice/Sigma - SIGMA DP2 Merrill - 3:2.X3F"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "failed",
+        "notes": "Current bundled LibRaw rejects this X3F at open(); no sensor decode. This is one sample, not a statement about all Sigma cameras."
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "sony-a7-iii",
+      "brand": "Sony",
+      "model": "ILCE-7M3",
+      "path": "samples/community-cc0/sony-a7-iii.ARW",
+      "bytes": 25639680,
+      "sha256": "250784580ea527442c09004417bb0eead484f2bf3ee8f9121a776ac65bb50d0f",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/2414/nice/Sony - ILCE-7M3 - 14bit 14bit compressed (3:2).ARW"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "group": "raw-matrix"
+    },
+    {
+      "id": "camera-dsc04011-arw",
+      "group": "camera",
+      "brand": "Sony",
+      "model": "ILCE-7M5 (a7 V)",
+      "path": "samples/camera/DSC04011.ARW",
+      "bytes": 45355008,
+      "sha256": "5098240e278537db95338f55de82061923f6fd76271d232ce40df4fc2cb29ee0",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Maintainer-contributed fixture. Public hosting and download for media QA and testing are authorized by the owner; other rights reserved.",
+      "licenseUrl": null,
+      "notes": "Current-generation lossless-compressed ARW; verbatim camera bytes. Pinned by Rust camera_fixtures and the Web qa-real-materials RAW family."
+    },
+    {
+      "id": "camera-img-4502-cr2",
+      "group": "camera",
+      "brand": "Canon",
+      "model": "EOS 80D",
+      "path": "samples/camera/IMG_4502.CR2",
+      "bytes": 32296302,
+      "sha256": "f1caa01c6d9668aba13e247b2aa42e82cf98f119e1e0e124c3d5e82b5b41d93e",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Maintainer-contributed fixture. Public hosting and download for media QA and testing are authorized by the owner; other rights reserved.",
+      "licenseUrl": null,
+      "notes": "TIFF-based Canon CR2 family; camera media payload. Public QA copy: Artist, owner and device identifiers removed; full RAW demosaic output verified byte-identical to original."
+    },
+    {
+      "id": "camera-timelapse-0054-dng",
+      "group": "camera",
+      "brand": "DJI",
+      "model": "AC002",
+      "path": "samples/camera/TIMELAPSE_0054.DNG",
+      "bytes": 19137536,
+      "sha256": "cf06e1a3c8217ffac743df5e5b3aa51cb7a3b4c7e6d94164dd9945cb01e05576",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Maintainer-contributed fixture. Public hosting and download for media QA and testing are authorized by the owner; other rights reserved.",
+      "licenseUrl": null,
+      "notes": "Drone timelapse DNG; camera media payload. Desktop demosaic byte golden and scripts/libraw-parity.mjs are pinned on this file. Public QA copy: identifying serial values replaced with zeros in place; original GPS values contain no location. Pinned native and WASM demosaic hashes verified unchanged."
+    },
+    {
+      "id": "camera-dsc03741-hif",
+      "group": "camera",
+      "brand": "Sony",
+      "model": "Same trip as DSC04011",
+      "path": "samples/camera/DSC03741.HIF",
+      "bytes": 3780608,
+      "sha256": "d8bc0119ae6dee1680afcabec24d628b41e0b6be0d6022e6ae969227785ab8ac",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Maintainer-contributed fixture. Public hosting and download for media QA and testing are authorized by the owner; other rights reserved.",
+      "licenseUrl": null,
+      "notes": "10-bit HEIF grid; LibRaw rejects it, exercising the HEIF grid path."
+    },
+    {
+      "id": "camera-canon-c0003-h264-1080p50-mp4",
+      "group": "camera",
+      "brand": "Canon",
+      "model": "EOS R system",
+      "path": "samples/camera/canon-c0003-h264-1080p50.mp4",
+      "bytes": 6887100,
+      "sha256": "2e56a587459a3d4acf098cd6accb7a6293f3a8b37010ae46076d00d42e9cbf3a",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Maintainer-contributed fixture. Public hosting and download for media QA and testing are authorized by the owner; other rights reserved.",
+      "licenseUrl": null,
+      "notes": "H.264 High, 1080p50, PCM audio, iec61966-2-4 transfer quirk. 1 s stream-copy prefix of C0003.MP4 (container rewritten, bitstream untouched); tests pin probed properties, not bytes."
+    },
+    {
+      "id": "camera-dji-0005-hevc-1080p60-mp4",
+      "group": "camera",
+      "brand": "DJI",
+      "model": "Unknown body",
+      "path": "samples/camera/dji-0005-hevc-1080p60.mp4",
+      "bytes": 7535374,
+      "sha256": "aa0c9acbae49a000273c0cf05d79b0eb7168c1c3d936fab65c7cb97ab0eaeb0f",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Maintainer-contributed fixture. Public hosting and download for media QA and testing are authorized by the owner; other rights reserved.",
+      "licenseUrl": null,
+      "notes": "HEVC Main, 1080p59.94, AAC. 1.5 s stream-copy prefix of DJI_20260808100433_0005_D.MP4."
+    },
+    {
+      "id": "camera-dji-0013-hevc-4k30-mp4",
+      "group": "camera",
+      "brand": "DJI",
+      "model": "Unknown body",
+      "path": "samples/camera/dji-0013-hevc-4k30.mp4",
+      "bytes": 11253818,
+      "sha256": "ccfb4637d24c1f447dcb62e32d3bc75780569c546324d1f6982c28b0c0e36253",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Maintainer-contributed fixture. Public hosting and download for media QA and testing are authorized by the owner; other rights reserved.",
+      "licenseUrl": null,
+      "notes": "HEVC Main, 3840x2160p29.97. 1 s stream-copy prefix of DJI_20260813015144_0013_D.MP4."
+    },
+    {
+      "id": "synthetic-tiny-h264-aac-mp4",
+      "group": "synthetic",
+      "brand": null,
+      "model": null,
+      "path": "samples/synthetic/tiny-h264-aac.mp4",
+      "bytes": 31471,
+      "sha256": "1c489d34c1838a17105dbede7148106abb3104fb86b711e743a126194daae53d",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Synthetic test media (FFmpeg testsrc2 / sine / generated LUT). Contains no third-party footage, audio or user media.",
+      "licenseUrl": null,
+      "notes": "H.264 320x180 30 fps yuv420p + AAC mono 48 kHz, 1.2 s. Generated from testsrc2 + sine; exact ffmpeg command in README."
+    },
+    {
+      "id": "synthetic-clip-6s-h264-aac-mp4",
+      "group": "synthetic",
+      "brand": null,
+      "model": null,
+      "path": "samples/synthetic/clip-6s-h264-aac.mp4",
+      "bytes": 174142,
+      "sha256": "c680502d4fd234ed02567175941e3f7dfa7d39a9576a047cd9950ee85cf38d13",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Synthetic test media (FFmpeg testsrc2 / sine / generated LUT). Contains no third-party footage, audio or user media.",
+      "licenseUrl": null,
+      "notes": "H.264 320x240 24 fps + AAC mono 44.1 kHz, 6.0 s. testsrc2-derived; original command not archived, bytes pinned here."
+    },
+    {
+      "id": "synthetic-sample-mock-webm",
+      "group": "synthetic",
+      "brand": null,
+      "model": null,
+      "path": "samples/synthetic/sample-mock.webm",
+      "bytes": 1277,
+      "sha256": "063909791cbad9d090442f98a1c228e26ae8339dc1d35b1f04ece68789abedb4",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Synthetic test media (FFmpeg testsrc2 / sine / generated LUT). Contains no third-party footage, audio or user media.",
+      "licenseUrl": null,
+      "notes": "VP8 64x64 2 fps, 12 s. Media bytes served by the desktop e2e Tauri mock."
+    },
+    {
+      "id": "synthetic-photo-chart-png",
+      "group": "synthetic",
+      "brand": null,
+      "model": null,
+      "path": "samples/synthetic/photo-chart.png",
+      "bytes": 31443,
+      "sha256": "f9123c87e4ccb3e53ce73f0576e26573943336bfa782718c16c000f0b78ce8d6",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Synthetic test media (FFmpeg testsrc2 / sine / generated LUT). Contains no third-party footage, audio or user media.",
+      "licenseUrl": null,
+      "notes": "512x512 testsrc2 colour chart, PNG."
+    },
+    {
+      "id": "synthetic-photo-chart-jpg",
+      "group": "synthetic",
+      "brand": null,
+      "model": null,
+      "path": "samples/synthetic/photo-chart.jpg",
+      "bytes": 24391,
+      "sha256": "b94e096b961b9bbf205c9c951f5da1c8dfaf3971538a54a18ad6580512cbe477",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Synthetic test media (FFmpeg testsrc2 / sine / generated LUT). Contains no third-party footage, audio or user media.",
+      "licenseUrl": null,
+      "notes": "512x512 testsrc2 colour chart, JPEG."
+    },
+    {
+      "id": "synthetic-photo-chart-heic",
+      "group": "synthetic",
+      "brand": null,
+      "model": null,
+      "path": "samples/synthetic/photo-chart.heic",
+      "bytes": 15205,
+      "sha256": "7c5a01d06ccd500d95ecd32ae3bde844a160ab9385dda302fbc39e569379c16f",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Synthetic test media (FFmpeg testsrc2 / sine / generated LUT). Contains no third-party footage, audio or user media.",
+      "licenseUrl": null,
+      "notes": "512x512 testsrc2 colour chart, single-tile HEIC."
+    },
+    {
+      "id": "synthetic-photo-chart-3072x2048-heic",
+      "group": "synthetic",
+      "brand": null,
+      "model": null,
+      "path": "samples/synthetic/photo-chart-3072x2048.heic",
+      "bytes": 69239,
+      "sha256": "21da909de07b8323515dac9c2bd14027e1d6dfd75d0616136f2116f886c8fe15",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Synthetic test media (FFmpeg testsrc2 / sine / generated LUT). Contains no third-party footage, audio or user media.",
+      "licenseUrl": null,
+      "notes": "3072x2048 testsrc2 colour chart as a 48-tile (512x512) HEIF grid."
+    },
+    {
+      "id": "synthetic-qa-identity-cube",
+      "group": "synthetic",
+      "brand": null,
+      "model": null,
+      "path": "samples/synthetic/qa-identity.cube",
+      "bytes": 315,
+      "sha256": "a93571c74edd8f4fb33872ea752300d3d1d7fb9fe2c96a39086965e6c14284b3",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Synthetic test media (FFmpeg testsrc2 / sine / generated LUT). Contains no third-party footage, audio or user media.",
+      "licenseUrl": null,
+      "notes": "Identity 3D LUT (.cube); zero drift after tone."
+    },
+    {
+      "id": "synthetic-qa-swap-cube",
+      "group": "synthetic",
+      "brand": null,
+      "model": null,
+      "path": "samples/synthetic/qa-swap.cube",
+      "bytes": 132779,
+      "sha256": "eada4e8eabe7e37f968909a95f917b90a82782d70e036a8475ac28dfe8a770fe",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Synthetic test media (FFmpeg testsrc2 / sine / generated LUT). Contains no third-party footage, audio or user media.",
+      "licenseUrl": null,
+      "notes": "Channel-swap 3D LUT (.cube); clean permutation used by the privacy and LUT e2e families."
+    },
+    {
+      "id": "nikon-coolpix-p7800",
+      "group": "raw-matrix",
+      "brand": "Nikon",
+      "model": "COOLPIX P7800",
+      "path": "samples/community-cc0/nikon-coolpix-p7800.NRW",
+      "bytes": 26992101,
+      "sha256": "27ac09537dd0f75523864dcf221278e2db354d490534bc13b6eabdc031060e51",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/data/Nikon/Coolpix%20P7800/DSCN2039.NRW"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "raw.pixls.us upload DSCN2039.NRW (the only file in that camera directory; CC0 per the repository table, entry 1425). 12-bit compressed NRW, 4032x3024. Added 2026-10-20 for the nrw-to-jpg page."
+    },
+    {
+      "id": "samsung-nx300",
+      "group": "raw-matrix",
+      "brand": "Samsung",
+      "model": "NX300",
+      "path": "samples/community-cc0/samsung-nx300.SRW",
+      "bytes": 22835672,
+      "sha256": "2087d4b351134e307c1c5e7a4fbf5691998a4c7b20451ba46f8f577d87b38052",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/data/Samsung/NX300/nx300.SRW"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "raw.pixls.us upload nx300.SRW (the only file in that camera directory; CC0 per the repository table, entry 1832). 12-bit SRW, 5536x3696. Added 2026-10-20 for the srw-to-jpg page."
+    },
+    {
+      "id": "samsung-nx500",
+      "group": "raw-matrix",
+      "brand": "Samsung",
+      "model": "NX500",
+      "path": "samples/community-cc0/samsung-nx500.SRW",
+      "bytes": 23951257,
+      "sha256": "3a1aeeb631b15dfa5be1bebe0e9c96f660ec96021eb6c45c073e33e982ab61b7",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/data/Samsung/NX500/SAM_2922.SRW"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "raw.pixls.us upload SAM_2922.SRW (one of four NX500 uploads, all CC0 per the repository table, entries 3668-3671; this generation uses the newer compressed SRW encoding). 6496x4336. Added 2026-10-20 for the srw-to-jpg page."
+    },
+    {
+      "id": "nikon-coolpix-p7100",
+      "group": "raw-matrix",
+      "brand": "Nikon",
+      "model": "COOLPIX P7100",
+      "path": "external/community-unlicensed/nikon-coolpix-p7100.NRW",
+      "bytes": 16360505,
+      "sha256": "563cb81e6aa0a857804ff09c8932074399c654e6b153b53cbc37a05565531cd7",
+      "distribution": "upstream-only",
+      "source": {
+        "official": false,
+        "page": "https://filesamples.com/formats/nrw",
+        "download": "https://filesamples.com/samples/image/nrw/sample1.nrw"
+      },
+      "license": "Unspecified: filesamples.com publishes no licence, author or source for this file. No redistribution permission established. Obtain separately from the source.",
+      "licenseUrl": null,
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "filesamples.com sample1.nrw, captured 2011-11-06; not the raw.pixls.us/rawsamples.ch P7100 file (different timestamp). 12-bit uncompressed NRW, 3664x2744. Added 2026-10-20 as the second NRW generation."
+    },
+    {
+      "id": "canon-eos-5ds",
+      "group": "raw-matrix",
+      "brand": "Canon",
+      "model": "EOS 5DS",
+      "path": "external/community-unlicensed/canon-eos-5ds.CR2",
+      "bytes": 67127952,
+      "sha256": "8d24674dc6845efd89fc0df8cc0f6a79a6fde891e26026dd52e35768ef6fa6b3",
+      "distribution": "upstream-only",
+      "source": {
+        "official": false,
+        "page": "https://filesamples.com/formats/cr2",
+        "download": "https://filesamples.com/samples/image/cr2/sample1.cr2"
+      },
+      "license": "Unspecified: filesamples.com publishes no licence, author or source for this file. No redistribution permission established. Obtain separately from the source.",
+      "licenseUrl": null,
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "filesamples.com sample1.cr2, captured 2015-07-23; not one of the three raw.pixls.us EOS 5DS uploads. 50 MP CR2, 8736x5856 (51.2 MP, just under the browser full-decode ceiling). Added 2026-10-20 for the cr2-to-jpg page."
+    },
+    {
+      "id": "apple-iphone-hdr-mov",
+      "group": "camera",
+      "brand": "Apple",
+      "model": "iPhone 16 Pro Max",
+      "path": "samples/camera/IMG_6400.MOV",
+      "bytes": 8375590,
+      "sha256": "e7dfc3b91c804b6f6655fc9ff191bfa41aa27dbd9d537f0a3f08e5b8ea069e50",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Maintainer-contributed fixture. Public hosting and download for media QA and testing are authorized by the owner; other rights reserved.",
+      "licenseUrl": null,
+      "nativeBaseline": null,
+      "notes": "Camera-captured HDR video: HEVC Main10 1920x1080@60, HLG (bt2020/arib-std-b67) with Dolby Vision profile 8, compatibility id 4, rotation -90, AAC audio. Derived from the owner-authorized camera test fixture. Public QA copy: GPS and location accuracy metadata removed; encoded packets, timing, codec and Dolby Vision side data preserved byte-for-byte."
+    },
+    {
+      "id": "apple-iphone-hdr-heic",
+      "group": "camera",
+      "brand": "Apple",
+      "model": "iPhone 16 Pro Max",
+      "path": "samples/camera/IMG_6403.HEIC",
+      "bytes": 1090612,
+      "sha256": "67b7686976e0404b68a38b9c17bd8879bbb38a34c808d033333275c664035bae",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Maintainer-contributed fixture. Public hosting and download for media QA and testing are authorized by the owner; other rights reserved.",
+      "licenseUrl": null,
+      "nativeBaseline": null,
+      "notes": "Camera-captured HDR photo: 186-tile HEIF grid with an associated Apple HDR gain map. Derived from the owner-authorized camera test fixture. Public QA copy: GPS EXIF removed; encoded packets and Apple HDR gain-map structure preserved."
+    },
+    {
+      "id": "canon-powershot-g6",
+      "group": "raw-matrix",
+      "brand": "Canon",
+      "model": "PowerShot G6",
+      "path": "samples/community-cc0/canon-powershot-g6.CRW",
+      "bytes": 8052032,
+      "sha256": "244378e1f5660b6cc6cefc93a75ed4928d0b28aa6304ff327b61c748538f4fef",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/data/Canon/PowerShot%20G6/CRW_2097.CRW"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "raw.pixls.us upload CRW_2097.CRW (the only file in that camera directory; CC0 per the repository table, entry 4226). Old Canon CIFF CRW, 3072x2304 inset inside a 3160x2344 frame with masked borders — also a regression case for the inset cropbox fix. Added 2026-10-21 for the crw-to-jpg page."
+    },
+    {
+      "id": "canon-eos-10d",
+      "group": "raw-matrix",
+      "brand": "Canon",
+      "model": "EOS 10D",
+      "path": "samples/community-cc0/canon-eos-10d.CRW",
+      "bytes": 7787330,
+      "sha256": "b0730eb3a67cc2281a32e0b2ee104199246928d954a68b7e5b72366514c73d02",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/data/Canon/EOS%2010D/CRW_7673.CRW"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "raw.pixls.us upload CRW_7673.CRW (the only .CRW in that camera directory; CC0 per the repository table, entries 2027/3164/3165). Early Canon CIFF CRW, 3072x2048 inset inside a 3152x2068 frame. Added 2026-10-21 as the second CRW generation for the crw-to-jpg page."
+    },
+    {
+      "id": "leica-v-lux-1",
+      "group": "raw-matrix",
+      "brand": "Leica",
+      "model": "V-LUX 1",
+      "path": "external/community-cc-by-nc-sa/leica-v-lux-1.RWL",
+      "bytes": 18001356,
+      "sha256": "6ec19030c8d86584f69d8fe0cfc27d5fc8d57be9e943c7ce5eeb0735f4329813",
+      "distribution": "upstream-only",
+      "source": {
+        "official": false,
+        "page": "https://www.rawsamples.ch/",
+        "download": "https://www.rawsamples.ch/raws/leica/vlux1/RAW_LEICA_VLUX1.RAW"
+      },
+      "license": "CC-BY-NC-SA-4.0 (rawsamples.ch site licence, as recorded for the raw.pixls.us imports from the same source). Obtain separately from the source subject to the non-commercial and share-alike terms.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "rawsamples.ch RAW_LEICA_VLUX1.RWL (Panasonic-made Leica V-LUX 1, 2007). 3680x2439 readout, inset 3648x2423 @ (16,8), no left/top masked border. Added 2026-10-21 for the rwl-to-jpg page."
+    },
+    {
+      "id": "hasselblad-cfv-16",
+      "group": "raw-matrix",
+      "brand": "Hasselblad",
+      "model": "CFV-16",
+      "path": "external/community-cc-by-nc-sa/hasselblad-cfv-16.3FR",
+      "bytes": 10907262,
+      "sha256": "ee798c0b703da3ec0a923e3d08a448fbc617041cf300e45f4fe30242d73a0e2b",
+      "distribution": "upstream-only",
+      "source": {
+        "official": false,
+        "page": "https://www.rawsamples.ch/",
+        "download": null
+      },
+      "license": "CC-BY-NC-SA-4.0 (rawsamples.ch site licence, as recorded for the raw.pixls.us imports from the same source). Obtain separately from the source subject to the non-commercial and share-alike terms.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "rawsamples.ch RAW_HASSELBLAD_CFV.3FR (CFV-16 digital back, 2007). 4096x4096 square sensor, no inset. Added 2026-10-21 for the 3fr-to-jpg page. The currently offered CFV sample differs from the pinned bytes; place a matching local copy manually."
+    },
+    {
+      "id": "minolta-dynax-5d",
+      "group": "raw-matrix",
+      "brand": "Minolta",
+      "model": "DYNAX 5D",
+      "path": "external/community-cc-by-nc-sa/minolta-dynax-5d.MRW",
+      "bytes": 9182496,
+      "sha256": "0b09b8e800af101a66d30162523234fc51cd1ddc2fd3f35652c0965e70e5ed69",
+      "distribution": "upstream-only",
+      "source": {
+        "official": false,
+        "page": "https://www.rawsamples.ch/",
+        "download": "https://www.rawsamples.ch/raws/minolta/5d/RAW_MINOLTA_5D.MRW"
+      },
+      "license": "CC-BY-NC-SA-4.0 (rawsamples.ch site licence, as recorded for the raw.pixls.us imports from the same source). Obtain separately from the source subject to the non-commercial and share-alike terms.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "rawsamples.ch RAW_MINOLTA_DYNAX5D.MRW (Dynax/Maxxum/Alpha 5D DSLR, 2006). 3016x2008, no inset. Added 2026-10-21 for the mrw-to-jpg page."
+    },
+    {
+      "id": "minolta-dimage-7",
+      "group": "raw-matrix",
+      "brand": "Minolta",
+      "model": "DiMAGE 7",
+      "path": "external/community-cc-by-nc-sa/minolta-dimage-7.MRW",
+      "bytes": 9990272,
+      "sha256": "4c5d4274bebb548f5f7b3001770903bc4023e7bfe4aeeebbd9d6fc08e81b03bb",
+      "distribution": "upstream-only",
+      "source": {
+        "official": false,
+        "page": "https://www.rawsamples.ch/",
+        "download": "https://www.rawsamples.ch/raws/minolta/RAW_MINOLTA_DIMAGE7.MRW"
+      },
+      "license": "CC-BY-NC-SA-4.0 (rawsamples.ch site licence, as recorded for the raw.pixls.us imports from the same source). Obtain separately from the source subject to the non-commercial and share-alike terms.",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "rawsamples.ch RAW_MINOLTA_DIMAGE7.MRW (DiMAGE 7 bridge camera, early-generation MRW). 2568x1928, no inset. Added 2026-10-21 as the second MRW generation."
+    },
+    {
+      "id": "om-system-om-1-ori",
+      "group": "raw-matrix",
+      "brand": "OM System",
+      "model": "OM-1 (.ORI)",
+      "path": "external/community-unlicensed/om-system-om-1.ORI",
+      "bytes": 18679633,
+      "sha256": "7a7355f74d53f369eb897e19817422779104070f1d8e8ff577ccb67c6080b8bc",
+      "distribution": "upstream-only",
+      "source": {
+        "official": false,
+        "page": "https://www.photographyblog.com/reviews/om_system_om_1_review/sample_images",
+        "download": null
+      },
+      "license": "Unspecified: Photography Blog (review sample image) publishes no licence for this file. No redistribution permission established. Obtain separately from the source.",
+      "licenseUrl": null,
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "Photography Blog OM-1 review sample saved as .ORI (the single frame the camera keeps beside a high-res composite; ORF structure, LibRaw make \"OM Digital\"). 5220x3912 readout, inset 5184x3888 @ (12,12). Model carries the extension suffix so the QA-10 test title differs from the ORF entry om-system-om-1. Added 2026-10-21 for the ori-to-jpg page. Exact direct download has not been verified; place a matching local copy manually."
+    },
+    {
+      "id": "phase-one-iq140",
+      "group": "raw-matrix",
+      "brand": "Phase One",
+      "model": "IQ140",
+      "path": "samples/community-cc0/phase-one-iq140.IIQ",
+      "bytes": 23186121,
+      "sha256": "4000a298fd41c38bc20e4f09049c15f9d4de1ddfbb636d0af84ab076bbf2c9c7",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/2021/nice/Phase%20One%20-%20IQ140%20-%20IIQ%20Sv2%20%284:3%29.TIF"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "IIQ S (compressed) colour-chart frame attached to LibRaw issue #371. 7372x5536 frame, 7320x5484 readout (margins 36/6), no inset; 40 MP. Added 2026-10-21 for the iiq-to-jpg page. Exact bytes also appear in the raw.pixls.us repository under CC0-1.0 (2017); source index and downloaded bytes verified against the original catalog SHA-256."
+    },
+    {
+      "id": "leaf-credo-40",
+      "group": "raw-matrix",
+      "brand": "Leaf",
+      "model": "Credo 40",
+      "path": "samples/community-cc0/leaf-credo-40.IIQ",
+      "bytes": 22168633,
+      "sha256": "16a347721421d63b8471b941e74b911518bb3d51e053161ca81a69beec03a657",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": "https://raw.pixls.us/",
+        "download": "https://raw.pixls.us/getfile.php/2014/nice/Leaf%20-%20Credo%2040%20-%20IIQ%20Sv2%20%284:3%29.IIQ"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "nativeBaseline": {
+        "decoder": "LibRaw 0.22.1",
+        "halfDecode": "passed",
+        "notes": null
+      },
+      "notes": "IIQ real-scene frame from a Leaf Credo 40 back, attached to LibRaw issue #371; same 7320x5484 readout geometry as the IQ140. Added 2026-10-21 as the second IIQ body. Exact bytes also appear in the raw.pixls.us repository under CC0-1.0 (2017); source index and downloaded bytes verified against the original catalog SHA-256."
+    },
+    {
+      "id": "synthetic-embedded-xmp-acr-input-jpg",
+      "group": "synthetic",
+      "brand": null,
+      "model": null,
+      "path": "samples/synthetic/embedded-xmp-acr-input.jpg",
+      "bytes": 134923,
+      "sha256": "d70285db7d8805d400a57e9a923ac3aa58b5929cb0f249a75d477f54470a1b9a",
+      "distribution": "git-lfs",
+      "source": {
+        "official": false,
+        "page": null,
+        "download": null
+      },
+      "license": "Maintainer-created synthetic QA fixture. Public hosting and download for media QA and testing are authorized by the owner; other rights reserved.",
+      "licenseUrl": null,
+      "notes": "Synthetic 1080x640 grayscale/color-gradient chart carrying genuine Adobe Camera Raw embedded XMP (Exposure2012 +1.00 EV, Highlights2012 -50, AlreadyApplied false). Source bytes are retained so decoder and embedded-edit integration tests can be reproduced."
+    }
+  ]
+}
